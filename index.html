@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tashwin Sasalu Jagadeesha</title>
+<meta name="description" content="AI engineer and researcher. NeurIPS 2026 author. Builds LLM systems, GPU kernels and distributed infrastructure. M.S. in AI at Northeastern University. Seeking Summer 2027 SWE and AI/ML internships.">
+<meta property="og:title" content="Tashwin Sasalu Jagadeesha — AI Engineer & Researcher">
+<meta property="og:description" content="NeurIPS 2026 author · production AI at scale · GPU & distributed systems. Seeking Summer 2027 SWE / AI-ML internships.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%232f4bff'/><text x='50%' y='54%' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='%23fff'>TSJ</text></svg>">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+:root{
+  --bg:#fafaf9; --panel:#ffffff; --ink:#0b0b0c; --ink-2:#4b4b50; --ink-3:#8c8c92; --line:#e3e3df;
+  --accent:#2f4bff; --accent-ink:#ffffff; --accent-soft:#e8ebff; --ok:#14a05a;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --sans:"Geist",system-ui,-apple-system,sans-serif; --mono:"Geist Mono",ui-monospace,Menlo,monospace;
+  --max:1240px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0a0a0b; --panel:#111113; --ink:#f3f3f1; --ink-2:#b0b0b6; --ink-3:#74747b; --line:#232326;
+    --accent:#6b7fff; --accent-ink:#0a0a0b; --accent-soft:#191d3d; --ok:#3ccf7f;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0a0a0b; --panel:#111113; --ink:#f3f3f1; --ink-2:#b0b0b6; --ink-3:#74747b; --line:#232326;
+  --accent:#6b7fff; --accent-ink:#0a0a0b; --accent-soft:#191d3d; --ok:#3ccf7f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:64px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--accent);color:var(--accent-ink)}
+svg{flex-shrink:0}
+
+.frame{max-width:var(--max);margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.row{border-bottom:1px solid var(--line)}
+@media (max-width:700px){body{font-size:16px}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .frame{display:flex;align-items:stretch;height:60px}
+.logo{display:flex;align-items:center;gap:10px;padding:0 24px 0 40px;border-right:1px solid var(--line);font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-.01em;white-space:nowrap}
+.logo i{width:12px;height:12px;background:var(--accent);display:inline-block}
+.nav-links{display:flex;align-items:stretch;margin-left:auto}
+.nav-links a,.nav-links button{display:flex;align-items:center;padding:0 22px;border:0;border-left:1px solid var(--line);font-size:14px;color:var(--ink-2);background:none;cursor:pointer;font-family:inherit;transition:background .15s,color .15s;white-space:nowrap}
+.nav-links a:hover,.nav-links button:hover{color:var(--ink);background:var(--panel)}
+.nav-links .cta{background:var(--ink);color:var(--bg);font-weight:500}
+.nav-links .cta:hover{background:var(--accent);color:var(--accent-ink)}
+@media (max-width:900px){.nav-links .hide-m{display:none}.logo{padding:0 16px}.nav-links a,.nav-links button{padding:0 16px}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;font-weight:500;font-size:15px;border:1px solid var(--ink);transition:background .15s,color .15s,border-color .15s}
+.btn-primary{background:var(--ink);color:var(--bg)}
+.btn-primary:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--bg)}
+
+/* hero */
+.hero{display:block}
+.hero-main{padding:72px 40px 64px}
+.status{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 60%,transparent)}70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.name{font-family:var(--display);font-weight:800;font-size:clamp(44px,7.6vw,108px);line-height:.92;letter-spacing:-.045em;margin-top:28px}
+.tagline{font-family:var(--display);font-weight:600;font-size:clamp(26px,3.4vw,44px);line-height:1.1;letter-spacing:-.025em;margin-top:22px}
+.mark{background:var(--accent);color:var(--accent-ink);padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero-sub{font-size:clamp(17px,1.6vw,19px);color:var(--ink-2);max-width:640px;margin-top:28px;line-height:1.55}
+.hero-sub strong{color:var(--ink);font-weight:600}
+.hero-cta{display:flex;gap:10px;margin-top:34px;flex-wrap:wrap}
+
+@media (max-width:700px){.hero-main{padding:48px 16px 44px}}
+
+/* ticker */
+.ticker{background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--line)}
+.ticker-track{display:inline-flex;animation:scroll 42s linear infinite;padding:15px 0}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker span{font-family:var(--mono);font-size:13.5px;letter-spacing:.04em;text-transform:uppercase;padding:0 0 0 26px;display:inline-flex;align-items:center;gap:26px}
+.ticker span::after{content:"";width:6px;height:6px;background:var(--accent);display:inline-block}
+.ticker b{color:var(--accent);font-weight:500;margin-right:-18px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* proof */
+.proof{display:grid;grid-template-columns:repeat(4,1fr)}
+.proof-item{padding:34px 28px 30px;border-right:1px solid var(--line)}
+.proof-item:last-child{border-right:0}
+.proof-num{font-family:var(--display);font-weight:700;font-size:clamp(40px,4.6vw,60px);line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.proof-num sup{font-size:.5em;color:var(--accent);vertical-align:top;margin-left:2px;position:relative;top:.1em}
+.proof-label{font-size:14px;color:var(--ink-2);margin-top:12px;line-height:1.45;max-width:220px}
+@media (max-width:860px){.proof{grid-template-columns:1fr 1fr}.proof-item:nth-child(2){border-right:0}.proof-item:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (max-width:420px){.proof-item{padding:26px 16px}}
+
+/* section heads */
+.sec-head{display:grid;grid-template-columns:120px minmax(0,1fr);border-bottom:1px solid var(--line)}
+.sec-idx{padding:56px 0 48px 40px;font-family:var(--mono);font-size:13px;color:var(--accent);border-right:1px solid var(--line)}
+.sec-title{padding:52px 40px 48px}
+.sec-label{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-3)}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(32px,4.4vw,56px);line-height:1.02;letter-spacing:-.035em;margin-top:12px;max-width:900px}
+h2 em{font-style:normal;color:var(--ink-3)}
+.lede{color:var(--ink-2);max-width:620px;margin-top:16px;font-size:17.5px}
+@media (max-width:700px){.sec-head{grid-template-columns:1fr}.sec-idx{display:none}.sec-title{padding:44px 16px 36px}}
+
+/* cells + hover inversion */
+.cells{display:grid}
+.cell{padding:34px 32px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .2s,color .2s;position:relative;min-width:0}
+.inv:hover{background:var(--ink);color:var(--bg)}
+.inv:hover p,.inv:hover li,.inv:hover .k{color:color-mix(in srgb,var(--bg) 72%,var(--ink))}
+.inv:hover .tag{border-color:color-mix(in srgb,var(--bg) 30%,var(--ink));color:var(--bg);background:transparent}
+.k{font-family:var(--mono);font-size:12px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em;transition:color .2s}
+
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-family:var(--mono);font-size:11.5px;padding:4px 9px;border:1px solid var(--line);color:var(--ink-2);background:var(--panel);transition:all .2s}
+
+/* why */
+.why{grid-template-columns:repeat(3,1fr)}
+.why .cell{border-bottom:0}
+.why .cell:nth-child(3n){border-right:0}
+.why h3{font-family:var(--display);font-size:24px;font-weight:700;letter-spacing:-.02em;margin:40px 0 12px;line-height:1.1}
+.why p{color:var(--ink-2);font-size:15.5px;transition:color .2s}
+.why .tags{margin-top:22px}
+@media (max-width:860px){.why{grid-template-columns:1fr}.why .cell{border-right:0;border-bottom:1px solid var(--line)}.why .cell:last-child{border-bottom:0}}
+
+/* experience */
+.job{display:grid;grid-template-columns:320px minmax(0,1fr);border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0}
+.job-side{padding:36px 32px 36px 40px;border-right:1px solid var(--line)}
+.job-side .inner{position:sticky;top:96px}
+.job-side .when{font-family:var(--mono);font-size:12.5px;color:var(--ink-3)}
+.job-side .co{font-family:var(--display);font-weight:700;font-size:36px;letter-spacing:-.03em;line-height:1.05;margin-top:10px}
+.job-side .role{font-size:15.5px;margin-top:8px;font-weight:500}
+.job-side .where{color:var(--ink-3);font-size:14px}
+.job-side .tags{margin-top:22px}
+.wins{display:flex;flex-direction:column}
+.win{display:grid;grid-template-columns:170px minmax(0,1fr);border-bottom:1px solid var(--line);transition:background .2s;flex:1}
+.win:last-child{border-bottom:0}
+.win:hover{background:var(--panel)}
+.win-num{padding:30px 24px;border-right:1px solid var(--line);font-family:var(--display);font-weight:700;font-size:40px;line-height:1;letter-spacing:-.04em;color:var(--accent)}
+.win-num small{display:block;font-family:var(--mono);font-size:11px;color:var(--ink-3);letter-spacing:.06em;margin-top:10px;text-transform:uppercase;font-weight:400}
+.win-body{padding:30px 32px}
+.win h4{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.win p{color:var(--ink-2);font-size:15.5px;margin-top:6px}
+@media (max-width:960px){.job{grid-template-columns:1fr}.job-side{border-right:0;border-bottom:1px solid var(--line);padding:30px 16px}.win{grid-template-columns:112px minmax(0,1fr)}.win-num{font-size:26px;padding:24px 12px}.win-body{padding:24px 16px}}
+
+/* research */
+.feature{display:grid;grid-template-columns:1.2fr 1fr;background:var(--ink);color:var(--bg);border-bottom:1px solid var(--line)}
+.feature>*{min-width:0}
+.feature-body{padding:52px 44px;border-right:1px solid color-mix(in srgb,var(--bg) 14%,var(--ink))}
+.venue{display:inline-flex;gap:8px;align-items:center;font-family:var(--mono);font-size:12px;padding:7px 12px;background:var(--accent);color:var(--accent-ink);letter-spacing:.05em;text-transform:uppercase}
+.feature h3{font-family:var(--display);font-weight:700;font-size:clamp(26px,3vw,38px);line-height:1.08;letter-spacing:-.03em;margin:24px 0 14px}
+.feature .authors{font-size:14px;color:color-mix(in srgb,var(--bg) 55%,var(--ink));margin-bottom:18px}
+.feature .authors b{color:var(--bg);font-weight:600}
+.feature p{color:color-mix(in srgb,var(--bg) 75%,var(--ink))}
+.finding{margin-top:22px;padding:18px 20px;border-left:3px solid var(--accent);background:color-mix(in srgb,var(--bg) 7%,var(--ink));font-size:15.5px;color:var(--bg)}
+.feature-actions{margin-top:28px}
+.feature .btn{border-color:var(--bg);color:var(--bg)}
+.feature .btn:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.feature-viz{padding:52px 40px;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.viz-title{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.feature .viz-title{color:color-mix(in srgb,var(--bg) 50%,var(--ink))}
+.stat-row{display:grid;grid-template-columns:1fr 1fr;border:1px solid color-mix(in srgb,var(--bg) 18%,var(--ink));margin-top:14px}
+.stat{padding:18px 20px}
+.stat+.stat{border-left:1px solid color-mix(in srgb,var(--bg) 18%,var(--ink))}
+.stat b{display:block;font-family:var(--display);font-weight:700;font-size:40px;line-height:1;letter-spacing:-.04em}
+.stat span{font-size:13px;color:color-mix(in srgb,var(--bg) 60%,var(--ink))}
+.bars{display:grid;gap:14px}
+.bar-row{display:grid;grid-template-columns:110px 1fr 50px;gap:12px;align-items:center;font-size:13.5px;color:var(--ink-2)}
+.feature .bar-row{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
+.bar-track{height:12px;background:var(--line)}
+.feature .bar-track{background:color-mix(in srgb,var(--bg) 14%,var(--ink))}
+.bar-fill{height:100%;width:0;background:var(--accent);transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.bar-fill.muted{background:var(--ink-3)}
+.bar-val{font-family:var(--mono);font-size:13px;color:var(--ink);text-align:right}
+.feature .bar-val{color:var(--bg)}
+.models{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.feature .tag{background:transparent;border-color:color-mix(in srgb,var(--bg) 22%,var(--ink));color:color-mix(in srgb,var(--bg) 80%,var(--ink))}
+@media (max-width:960px){.feature{grid-template-columns:1fr}.feature-body{border-right:0;border-bottom:1px solid color-mix(in srgb,var(--bg) 14%,var(--ink))}}
+@media (max-width:700px){.feature-body,.feature-viz{padding:36px 16px}.bar-row{grid-template-columns:92px 1fr 44px}}
+
+.papers{grid-template-columns:1fr 1fr}
+.papers .cell:nth-child(2n){border-right:0}
+.pill{display:inline-block;font-family:var(--mono);font-size:11.5px;padding:4px 10px;border:1px solid var(--line);color:var(--ink-2);text-transform:uppercase;letter-spacing:.05em}
+.paper h3{font-family:var(--display);font-weight:700;font-size:25px;line-height:1.12;letter-spacing:-.025em;margin:20px 0 12px}
+.paper p{color:var(--ink-2);font-size:15.5px}
+.paper .bars{margin-top:26px;padding-top:22px;border-top:1px dashed var(--line)}
+@media (max-width:860px){.papers{grid-template-columns:1fr}.papers .cell{border-right:0}}
+
+.pub{display:grid;grid-template-columns:200px minmax(0,1fr);border-bottom:1px solid var(--line);transition:background .2s}
+.pub:last-child{border-bottom:0}
+.pub:hover{background:var(--panel)}
+.pub-v{padding:24px 24px 24px 40px;font-family:var(--mono);font-size:13px;color:var(--accent);border-right:1px solid var(--line)}
+.pub-b{padding:24px 32px}
+.pub h4{font-size:16.5px;font-weight:600;line-height:1.35}
+.pub p{color:var(--ink-2);font-size:14.5px;margin-top:4px}
+.pub p a{border-bottom:1px solid var(--line);word-break:break-all}
+.pub p a:hover{border-color:var(--accent);color:var(--accent)}
+@media (max-width:700px){.pub{grid-template-columns:1fr}.pub-v{border-right:0;padding:20px 16px 0}.pub-b{padding:6px 16px 20px}}
+
+/* projects */
+.proj-grid{grid-template-columns:repeat(6,1fr)}
+.proj{grid-column:span 2;display:flex;flex-direction:column}
+.proj.wide{grid-column:span 3}
+.proj:nth-child(3),.proj:nth-child(5){border-right:0}
+.proj:nth-child(4),.proj:nth-child(5){border-bottom:0}
+.proj-top{display:flex;justify-content:space-between;align-items:center}
+.proj-top .arrow{font-size:18px;color:var(--ink-3);transition:transform .2s,color .2s}
+.proj:hover .arrow{transform:translate(3px,-3px);color:var(--accent)}
+.proj h3{font-family:var(--display);font-weight:800;font-size:36px;line-height:1;letter-spacing:-.04em;margin:28px 0 8px}
+.proj .tagline{font-size:15px;font-weight:500}
+.proj ul{list-style:none;margin:18px 0 24px;display:grid;gap:10px}
+.proj li{font-size:14.5px;color:var(--ink-2);padding-left:18px;position:relative;transition:color .2s}
+.proj li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--accent)}
+.proj .big{display:flex;gap:28px;margin-top:auto;padding-top:20px;border-top:1px dashed var(--line);margin-bottom:20px}
+.proj .big b{display:block;font-family:var(--display);font-weight:700;font-size:34px;line-height:1;letter-spacing:-.04em;color:var(--accent)}
+.proj .big span{font-size:12px;color:var(--ink-3)}
+.inv:hover .big span{color:color-mix(in srgb,var(--bg) 60%,var(--ink))}
+.inv:hover .big{border-color:color-mix(in srgb,var(--bg) 25%,var(--ink))}
+@media (max-width:960px){
+  .proj,.proj.wide{grid-column:span 3}
+  .proj:nth-child(n){border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .proj:nth-child(even){border-right:0}
+  .proj:nth-child(5){grid-column:span 6;border-right:0;border-bottom:0}
+}
+@media (max-width:700px){
+  .proj-grid{grid-template-columns:1fr}
+  .proj,.proj.wide,.proj:nth-child(5){grid-column:auto}
+  .proj:nth-child(n){border-right:0}
+  .cell{padding:30px 16px}
+}
+
+/* skills */
+.skills{grid-template-columns:repeat(4,1fr)}
+.skills .cell{border-bottom:0}
+.skills .cell:nth-child(4n){border-right:0}
+.skills h4{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;font-weight:500}
+.skills ul{list-style:none;display:grid;gap:8px;font-size:15.5px}
+@media (max-width:860px){.skills{grid-template-columns:1fr 1fr}.skills .cell:nth-child(2n){border-right:0}.skills .cell:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+/* education */
+.edu{grid-template-columns:1fr 1fr}
+.edu .cell{border-bottom:0}
+.edu .cell:nth-child(2n){border-right:0}
+.edu .when{font-family:var(--mono);font-size:12.5px;color:var(--ink-3)}
+.edu h3{font-family:var(--display);font-weight:700;font-size:32px;letter-spacing:-.03em;line-height:1.05;margin:14px 0 8px}
+.edu p{color:var(--ink-2);font-size:15.5px}
+.gpa{display:inline-block;margin-top:18px;font-family:var(--mono);font-size:13px;padding:5px 11px;background:var(--accent);color:var(--accent-ink)}
+@media (max-width:760px){.edu{grid-template-columns:1fr}.edu .cell{border-right:0}.edu .cell:first-child{border-bottom:1px solid var(--line)}}
+
+/* contact */
+.contact{background:var(--accent);color:var(--accent-ink)}
+.contact .frame{border-color:color-mix(in srgb,var(--accent-ink) 20%,var(--accent))}
+.contact-inner{padding:96px 40px 40px}
+.contact .sec-label{color:color-mix(in srgb,var(--accent-ink) 70%,var(--accent))}
+.contact h2{font-size:clamp(42px,7.2vw,100px);letter-spacing:-.05em;line-height:.95;max-width:none;margin-top:18px}
+.contact h2 em{color:color-mix(in srgb,var(--accent-ink) 60%,var(--accent))}
+.contact p{color:color-mix(in srgb,var(--accent-ink) 85%,var(--accent));max-width:600px;margin-top:26px;font-size:18px}
+.mail{display:inline-block;margin-top:40px;font-family:var(--display);font-weight:600;font-size:clamp(22px,3.8vw,44px);letter-spacing:-.025em;border-bottom:2px solid currentColor;padding-bottom:4px;word-break:break-all;transition:opacity .2s}
+.mail:hover{opacity:.75}
+.links{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1px solid color-mix(in srgb,var(--accent-ink) 25%,var(--accent))}
+.links a{padding:22px 20px;border-right:1px solid color-mix(in srgb,var(--accent-ink) 25%,var(--accent));font-weight:500;display:flex;justify-content:space-between;align-items:center;transition:background .15s,color .15s}
+.links a:last-child{border-right:0}
+.links a:hover{background:var(--accent-ink);color:var(--accent)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:22px 40px;border-top:1px solid color-mix(in srgb,var(--accent-ink) 25%,var(--accent));font-family:var(--mono);font-size:12.5px;color:color-mix(in srgb,var(--accent-ink) 70%,var(--accent))}
+@media (max-width:760px){.contact-inner{padding:72px 16px 32px}.links{grid-template-columns:1fr 1fr}.links a:nth-child(2){border-right:0}.links a:nth-child(-n+2){border-bottom:1px solid color-mix(in srgb,var(--accent-ink) 25%,var(--accent))}.foot{padding:20px 16px}}
+
+/* ---- first-screen compaction: hero + proof + why visible on landing ---- */
+@media (min-width:1001px){
+  .hero-main{padding:40px 40px 36px}
+  .name{font-size:clamp(40px,4.5vw,62px);line-height:1;margin-top:16px}
+  .name br{display:none}
+  .tagline{font-size:clamp(22px,2.3vw,32px);margin-top:12px}
+  .hero-sub{font-size:17px;margin-top:14px;max-width:700px}
+  .hero-cta{margin-top:22px}
+  .hero-cta .btn{padding:12px 20px;font-size:14.5px}
+        .proof-item{padding:20px 28px 18px}
+  .proof-num{font-size:clamp(32px,3.2vw,44px)}
+  .proof-label{font-size:13.5px;margin-top:6px;max-width:240px}
+  #why .sec-idx{padding:20px 0 18px 40px}
+  #why .sec-title{padding:18px 40px;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+  #why h2{font-size:clamp(22px,2.1vw,30px);margin-top:0;letter-spacing:-.025em}
+  #why .cell{padding:22px 28px 24px}
+  #why h3{font-size:21px;margin:14px 0 8px}
+  #why p{font-size:15px;line-height:1.55}
+  #why .tags{margin-top:14px}
+}
+
+@media (min-width:1001px) and (max-height:840px){
+  .hero-main{padding:26px 40px 24px}
+  .name{margin-top:10px}
+  .tagline{margin-top:8px}
+  .hero-sub{margin-top:10px;font-size:16px}
+  .hero-cta{margin-top:16px}
+      .proof-item{padding:14px 28px 12px}
+  .proof-num{font-size:34px}
+  #why .sec-idx{padding:13px 0 11px 40px}
+  #why .sec-title{padding:11px 40px}
+  #why .cell{padding:16px 28px 18px}
+  #why h3{margin:8px 0 6px;font-size:20px}
+  #why .tags{margin-top:10px}
+}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1),background .2s,color .2s}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.bar-fill{transition:none}.dot,.ticker-track{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="frame">
+    <a href="#top" class="logo"><i></i>Tashwin S J</a>
+    <div class="nav-links">
+      <a href="#experience" class="hide-m">Experience</a>
+      <a href="#research" class="hide-m">Research</a>
+      <a href="#projects" class="hide-m">Projects</a>
+      <a href="#skills" class="hide-m">Skills</a>
+      <button id="themeBtn" aria-label="Toggle colour theme">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a href="#contact" class="cta">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<header class="row" id="top">
+  <div class="frame hero">
+    <div class="hero-main">
+      <div class="status rv"><span class="dot"></span>Seeking Summer 2027 SWE &amp; AI/ML internships</div>
+      <h1 class="name rv">Tashwin Sasalu <br>Jagadeesha</h1>
+      <p class="tagline rv">I ship <span class="mark">AI</span> and <span class="mark">full-stack systems.</span></p>
+      <p class="hero-sub rv">AI engineer and <strong>NeurIPS 2026 author</strong>, now doing an M.S. in AI at <strong>Northeastern</strong>. I spent two years shipping production systems used by <strong>2,000+ companies</strong>. My work runs from LLM agents to scalable multi-tenant software to CUDA kernels and Raft-replicated storage.</p>
+      <div class="hero-cta rv">
+        <a href="#experience" class="btn btn-primary">See my experience
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="Tashwin_resume.pdf" class="btn btn-ghost" download>Download résumé
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg></a>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<div class="row">
+  <div class="frame proof">
+    <div class="proof-item rv"><div class="proof-num" data-count="151160">151,160</div><div class="proof-label">end users on a platform I owned end to end</div></div>
+    <div class="proof-item rv"><div class="proof-num"><span data-count="84">84</span><sup>%</sup></div><div class="proof-label">faster time-to-remediate across 7,000+ devices</div></div>
+    <div class="proof-item rv"><div class="proof-num" data-count="21120">21,120</div><div class="proof-label">controlled LLM trials in my NeurIPS study</div></div>
+    <div class="proof-item rv"><div class="proof-num" data-count="3">3</div><div class="proof-label">peer-reviewed papers: NeurIPS and two IEEE venues</div></div>
+  </div>
+</div>
+
+<!-- WHY -->
+<section id="why" class="row">
+  <div class="frame">
+    <div class="sec-head">
+      <div class="sec-idx">(01)</div>
+      <div class="sec-title rv"><div class="sec-label">Why me</div><h2>An engineer who measures, <em>and a researcher who ships.</em></h2></div>
+    </div>
+    <div class="cells why">
+      <div class="cell inv rv">
+        <div class="k">01 / Production</div>
+        <h3>I've owned real systems</h3>
+        <p>I designed the data model, APIs and UI for a multi-tenant platform used by 2,000 MSPs. I also built vulnerability scanners from scratch and automation that generates 10,000+ reports a month.</p>
+        <div class="tags"><span class="tag">Rust</span><span class="tag">TypeScript</span><span class="tag">Angular</span><span class="tag">Next.js</span></div>
+      </div>
+      <div class="cell inv rv">
+        <div class="k">02 / Applied AI</div>
+        <h3>LLMs that hold up</h3>
+        <p>I built a compliance reviewer with 96% precision on 5,000 floor plans and multi-agent workflows that auto-resolve 65% of tickets. My retrieval work refuses to make claims it can't cite.</p>
+        <div class="tags"><span class="tag">Agents</span><span class="tag">Tool calling</span><span class="tag">RAG</span><span class="tag">Multimodal</span></div>
+      </div>
+      <div class="cell inv rv">
+        <div class="k">03 / Rigor</div>
+        <h3>Results I can defend</h3>
+        <p>I run factorial designs across 6 models with bootstrap CIs and effect sizes. I check every CUDA kernel against reference implementations, and fault-injection CI kills nodes on every commit.</p>
+        <div class="tags"><span class="tag">Experiment design</span><span class="tag">CUDA</span><span class="tag">Go</span><span class="tag">Raft</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span><b>151,160</b> end users</span><span><b>84%</b> faster remediation</span><span><b>NeurIPS</b> 2026 author</span><span><b>96%</b> precision on 5,000 plans</span><span><b>10,000+</b> reports / month</span><span><b>65%</b> tickets auto-resolved</span><span><b>8×</b> faster CUDA conv</span><span><b>21,120</b> LLM trials</span><span><b>2,000</b> MSPs adopted</span>
+    <span><b>151,160</b> end users</span><span><b>84%</b> faster remediation</span><span><b>NeurIPS</b> 2026 author</span><span><b>96%</b> precision on 5,000 plans</span><span><b>10,000+</b> reports / month</span><span><b>65%</b> tickets auto-resolved</span><span><b>8×</b> faster CUDA conv</span><span><b>21,120</b> LLM trials</span><span><b>2,000</b> MSPs adopted</span>
+  </div>
+</div>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="row">
+  <div class="frame">
+    <div class="sec-head">
+      <div class="sec-idx">(02)</div>
+      <div class="sec-title rv"><div class="sec-label">Experience</div><h2>Two years of shipping, <em>measured in outcomes.</em></h2></div>
+    </div>
+
+    <div class="job">
+      <div class="job-side"><div class="inner">
+        <div class="when">Jul 2025 — Aug 2026</div>
+        <div class="co">ConnectSecure</div>
+        <div class="role">Software Developer</div>
+        <div class="where">Bangalore, India</div>
+        <div class="tags"><span class="tag">Rust</span><span class="tag">Angular</span><span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">REST</span><span class="tag">CVE mapping</span></div>
+      </div></div>
+      <div class="wins">
+        <div class="win rv">
+          <div class="win-num">84%<small>faster fixes</small></div>
+          <div class="win-body"><h4>ChromeOS vulnerability scanners, built from scratch</h4>
+          <p>Scanners for web apps, extensions, Android apps and Crostini packages map CVEs across 7,000+ managed devices. Remote patch orchestration cut time-to-remediate by 84%.</p></div>
+        </div>
+        <div class="win rv">
+          <div class="win-num">2,000<small>MSPs adopted</small></div>
+          <div class="win-body"><h4>Multi-tenant training platform, owned end to end</h4>
+          <p>I designed the data model, REST APIs and UI in Rust, Angular and TypeScript/Next.js. The platform reached 2,000 managed service providers serving 151,160 end users.</p></div>
+        </div>
+        <div class="win rv">
+          <div class="win-num">93%<small>less manual work</small></div>
+          <div class="win-body"><h4>Automated customer reporting</h4>
+          <p>Vulnerability, remediation and infrastructure-health reports for MSP workflows now generate automatically, more than 10,000 a month.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-side"><div class="inner">
+        <div class="when">Jan 2025 — Jul 2025</div>
+        <div class="co">Optio AI</div>
+        <div class="role">AI R&amp;D Engineer</div>
+        <div class="where">Bangalore, India</div>
+        <div class="tags"><span class="tag">LLM agents</span><span class="tag">Multimodal</span><span class="tag">CAD preprocessing</span><span class="tag">Python</span><span class="tag">Rust</span></div>
+      </div></div>
+      <div class="wins">
+        <div class="win rv">
+          <div class="win-num">96%<small>precision</small></div>
+          <div class="win-body"><h4>LLM compliance reviewer for commercial floor plans</h4>
+          <p>A multimodal reviewer checks DWG/DXF/PDF CAD drawings against building codes and ADA/fire-safety rules. Across 5,000 plans it cut manual review time by 84%.</p></div>
+        </div>
+        <div class="win rv">
+          <div class="win-num">65%<small>auto-resolved</small></div>
+          <div class="win-body"><h4>Tool-calling multi-agent workflows</h4>
+          <p>Agent pipelines handle ticket intake, triage, routing and resolution for operations teams.</p></div>
+        </div>
+        <div class="win rv">
+          <div class="win-num">2,000+<small>deployments</small></div>
+          <div class="win-body"><h4>Vulnerability-intelligence services</h4>
+          <p>Remediation-insight services with Python and Rust backends run in enterprise cybersecurity deployments, on-prem and SaaS.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-side"><div class="inner">
+        <div class="when">May 2024 — Jul 2024</div>
+        <div class="co">Convoflux</div>
+        <div class="role">Machine Learning Intern</div>
+        <div class="where">Bangalore, India</div>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Vector DB</span><span class="tag">Scraping</span><span class="tag">RAG</span></div>
+      </div></div>
+      <div class="wins">
+        <div class="win rv">
+          <div class="win-num">RAG<small>grounded QA</small></div>
+          <div class="win-body"><h4>Retrieval-augmented generation over a vector database</h4>
+          <p>I built scraping and cleaning pipelines, plus a RAG system that grounds its answers in retrieved documents.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research" class="row">
+  <div class="frame">
+    <div class="sec-head">
+      <div class="sec-idx">(03)</div>
+      <div class="sec-title rv"><div class="sec-label">Research</div><h2>Asking whether LLMs work <em>for the reasons we think they do.</em></h2>
+        <p class="lede">My research covers LLM evaluation, agentic systems and trustworthy AI. I care about mechanisms, not only outcomes.</p></div>
+    </div>
+
+    <article class="feature">
+      <div class="feature-body rv">
+        <span class="venue">★ NeurIPS 2026 · Published</span>
+        <h3>Outcome Without Mechanism: LLMs Reproduce Group Polarization by Imitation, Not Social Comparison</h3>
+        <div class="authors"><b>T. Sasalu Jagadeesha</b>, et al.</div>
+        <p>Do LLM agents polarize in groups the way people do, and for the same reasons? I adapted the classic human Persuasive Arguments vs. Social Comparison dissociation into a factorial design: arguments × positions × private/public framing × intellective vs. judgmental items.</p>
+        <div class="finding"><b>Finding:</b> argument influence matched the human pattern and did not change with privacy. But seeing peers' bare numbers shifted opinions even when responses were private. That is the signature of <em>imitation</em>, not social comparison.</div>
+        <div class="feature-actions">
+          <a class="btn" href="https://openreview.net/forum?id=mW0m1MlraP" target="_blank" rel="noopener">Read on OpenReview ↗</a>
+        </div>
+      </div>
+      <div class="feature-viz rv">
+        <div>
+          <div class="viz-title">Scale of the study</div>
+          <div class="stat-row">
+            <div class="stat"><b>21,120</b><span>controlled trials</span></div>
+            <div class="stat"><b>6</b><span>frontier &amp; open models</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="viz-title">Argument effect size (Cohen's d)</div>
+          <div class="bars" style="margin-top:16px">
+            <div class="bar-row"><span>Intellective</span><div class="bar-track"><div class="bar-fill" data-w="61"></div></div><span class="bar-val">1.03</span></div>
+            <div class="bar-row"><span>Judgmental</span><div class="bar-track"><div class="bar-fill" data-w="90"></div></div><span class="bar-val">1.51</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="viz-title">Models evaluated</div>
+          <div class="models">
+            <span class="tag">Claude Haiku-4.5</span><span class="tag">Claude Sonnet-5</span><span class="tag">GPT-5.4-mini</span><span class="tag">Gemini-2.5-Flash</span><span class="tag">DeepSeek-V3.1</span><span class="tag">Llama-3.1-8B</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <div class="cells papers">
+      <article class="cell paper rv">
+        <span class="pill">Ongoing · 2026</span>
+        <h3>The Plateau Problem: Agent Cards Allocate Among the Fluent, Not the Best</h3>
+        <p>An agent-to-agent marketplace that measures hidden competence instead of trusting self-published Agent Cards. It covers 9 LLM providers, 4 skills and 1,260 graded answers, with held-out routers tested under four information regimes.</p>
+        <div class="bars">
+          <div class="viz-title">Tasks routed to the competence oracle</div>
+          <div class="bar-row"><span>Faith-based</span><div class="bar-track"><div class="bar-fill" data-w="35"></div></div><span class="bar-val">35%</span></div>
+          <div class="bar-row"><span>Marketed</span><div class="bar-track"><div class="bar-fill muted" data-w="14"></div></div><span class="bar-val">14%</span></div>
+        </div>
+      </article>
+      <article class="cell paper rv">
+        <span class="pill">Ongoing · 2026</span>
+        <h3>Supply Chains Are DAGs, Not Trees: Recovering Derivation Type from Neural Artifacts</h3>
+        <p>DerivType classifies a checkpoint as independent, fine-tuned, merged or quantized using only layerwise weight statistics (task-vector energy, spectra, sparsity, kurtosis). It needs no activations and no test data.</p>
+        <div class="bars">
+          <div class="viz-title">4-way accuracy · 76-model zoo · repeated 4-fold CV</div>
+          <div class="bar-row"><span>DerivType</span><div class="bar-track"><div class="bar-fill" data-w="93.8"></div></div><span class="bar-val">93.8%</span></div>
+          <div class="bar-row"><span>Cosine / ℓ₂</span><div class="bar-track"><div class="bar-fill muted" data-w="58.8"></div></div><span class="bar-val">58.8%</span></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="pubs">
+      <div class="pub"><div class="pub-v">NeurIPS 2026</div><div class="pub-b"><h4>Outcome Without Mechanism: LLMs Reproduce Group Polarization by Imitation, Not Social Comparison</h4><p>First author. <a href="https://openreview.net/forum?id=mW0m1MlraP" target="_blank" rel="noopener">openreview.net/forum?id=mW0m1MlraP</a></p></div></div>
+      <div class="pub"><div class="pub-v">IEEE AIDE 2025</div><div class="pub-b"><h4>Enhancing Out-of-Vocabulary Token Representation with Aggregated CRFs for Kannada NER</h4><p>First author. Additive pooling over XLM-RoBERTa subtokens plus a CRF reached F1 78.97 on Naamapadam, beating a vanilla CRF.</p></div></div>
+      <div class="pub"><div class="pub-v">IEEE CAIT 2024</div><div class="pub-b"><h4>Real-Time Lane Detection using Computer Vision Techniques with Object Detection</h4><p>Co-author. Indexed in IEEE Xplore (EI Compendex, Scopus).</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="row">
+  <div class="frame">
+    <div class="sec-head">
+      <div class="sec-idx">(04)</div>
+      <div class="sec-title rv"><div class="sec-label">Selected projects</div><h2>From the kernel up, <em>built to be verified.</em></h2></div>
+    </div>
+
+    <div class="cells proj-grid">
+      <article class="cell proj inv rv">
+        <div class="proj-top"><span class="k">GPU · Inference</span><span class="arrow">↗</span></div>
+        <h3>FuseLane</h3>
+        <div class="tagline">GPU kernel &amp; inference optimization</div>
+        <ul>
+          <li>Tiled implicit-GEMM CUDA convolution on ResNet-50 3×3 layers</li>
+          <li>CUTLASS FP16 Tensor Core kernel with a fused bias-ReLU-residual epilogue, within 15% of cuDNN</li>
+          <li>NCCL all-reduce overlapped with the backward pass on CUDA streams</li>
+        </ul>
+        <div class="big"><div><b>8×</b><span>vs naive conv</span></div><div><b>3×</b><span>lower p99 (TensorRT)</span></div></div>
+        <div class="tags"><span class="tag">C++</span><span class="tag">CUDA</span><span class="tag">CUTLASS</span><span class="tag">TensorRT</span><span class="tag">NCCL</span></div>
+      </article>
+
+      <article class="cell proj inv rv">
+        <div class="proj-top"><span class="k">Distributed systems</span><span class="arrow">↗</span></div>
+        <h3>Shardline</h3>
+        <div class="tagline">Fault-tolerant distributed object store</div>
+        <ul>
+          <li>Raft-replicated metadata, consistent-hash placement, 6+3 Reed-Solomon coding</li>
+          <li>Rebuilt a 10 GB volume after a double node failure</li>
+          <li>Jenkins fault-injection pipeline kills nodes on every commit</li>
+        </ul>
+        <div class="big"><div><b>3</b><span>node failures tolerated</span></div><div><b>1.5×</b><span>storage overhead</span></div></div>
+        <div class="tags"><span class="tag">Go</span><span class="tag">Raft</span><span class="tag">PostgreSQL</span><span class="tag">Kubernetes</span></div>
+      </article>
+
+      <article class="cell proj inv rv">
+        <div class="proj-top"><span class="k">HPC · Scheduling</span><span class="arrow">↗</span></div>
+        <h3>Fairslot</h3>
+        <div class="tagline">GPU cluster job scheduler</div>
+        <ul>
+          <li>SLURM-style sbatch/squeue, an LSF bsub adapter, cgroup v2 isolation, CUDA MPS partitioning</li>
+          <li>EASY backfill benchmarked on a 200-job trace</li>
+          <li>CI fails on GPU memory leaks, captures a CUPTI trace and bisects the offending commit</li>
+        </ul>
+        <div class="big"><div><b>+20%</b><span>GPU occupancy vs FIFO</span></div></div>
+        <div class="tags"><span class="tag">C++</span><span class="tag">Linux</span><span class="tag">cgroups v2</span><span class="tag">SLURM</span></div>
+      </article>
+
+      <article class="cell proj wide inv rv">
+        <div class="proj-top"><span class="k">Trustworthy RAG</span><span class="arrow">↗</span></div>
+        <h3>CiteSafe</h3>
+        <div class="tagline">Retrieval that refuses to make claims it can't cite</div>
+        <ul>
+          <li>Hybrid BM25 + embedding retrieval over regulatory text: 21 CFR, NIST 800-53, ITAR/EAR</li>
+          <li>Citation-faithfulness checks quote source spans and reject uncited claims</li>
+        </ul>
+        <div class="tags" style="margin-top:auto"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">Hybrid retrieval</span><span class="tag">Compliance</span></div>
+      </article>
+
+      <article class="cell proj wide inv rv">
+        <div class="proj-top"><span class="k">Streaming · Knowledge graphs</span><span class="arrow">↗</span></div>
+        <h3>News-Stream KG</h3>
+        <div class="tagline">Real-time news to a queryable knowledge graph</div>
+        <ul>
+          <li>Streaming pipeline with entity and sentiment tagging</li>
+          <li>Neo4j knowledge graph and a query API to filter by entity and topic</li>
+        </ul>
+        <div class="tags" style="margin-top:auto"><span class="tag">Kafka</span><span class="tag">Spark</span><span class="tag">Neo4j</span><span class="tag">NER</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="row">
+  <div class="frame">
+    <div class="sec-head">
+      <div class="sec-idx">(05)</div>
+      <div class="sec-title rv"><div class="sec-label">Toolkit</div><h2>Comfortable across the stack.</h2></div>
+    </div>
+    <div class="cells skills">
+      <div class="cell rv"><h4>Languages</h4><ul><li>Python</li><li>C++ / C</li><li>CUDA</li><li>Go</li><li>Rust</li><li>TypeScript / JS</li><li>Java · SQL · Bash</li></ul></div>
+      <div class="cell rv"><h4>AI / ML</h4><ul><li>PyTorch</li><li>LLM agents &amp; tool calling</li><li>RAG &amp; vector DBs</li><li>TensorRT · CUTLASS</li><li>cuDNN · cuBLAS · NCCL</li><li>NumPy · SciPy · scikit-learn</li><li>Experiment design &amp; stats</li></ul></div>
+      <div class="cell rv"><h4>Web &amp; Backend</h4><ul><li>React</li><li>Angular</li><li>Next.js</li><li>Node.js</li><li>REST APIs</li><li>PostgreSQL</li><li>Microservices</li></ul></div>
+      <div class="cell rv"><h4>Systems &amp; Infra</h4><ul><li>Linux · cgroups</li><li>Docker · Kubernetes</li><li>AWS</li><li>Kafka · Spark · Neo4j</li><li>Jenkins · GitLab CI · Ansible</li><li>SLURM · LSF</li><li>Raft</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="row">
+  <div class="frame">
+    <div class="sec-head">
+      <div class="sec-idx">(06)</div>
+      <div class="sec-title rv"><div class="sec-label">Education</div><h2>Where I trained.</h2></div>
+    </div>
+    <div class="cells edu">
+      <div class="cell rv">
+        <div class="when">Sep 2026 — May 2028 (expected)</div>
+        <h3>Northeastern University</h3>
+        <p>M.S. in Artificial Intelligence<br>Khoury College of Computer Sciences · Boston, MA</p>
+      </div>
+      <div class="cell rv">
+        <div class="when">Aug 2021 — May 2025</div>
+        <h3>PES University</h3>
+        <p>B.Tech. in Computer Science &amp; Engineering · Bangalore<br>Deep Learning, NLP, Big Data, Data Analytics</p>
+        <span class="gpa">GPA 8.48 / 10</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<footer class="contact" id="contact">
+  <div class="frame">
+    <div class="contact-inner">
+      <div class="sec-label">(07) Contact</div>
+      <h2>Let's build something <em>worth measuring.</em></h2>
+      <p>I'm looking for Summer 2027 software engineering and AI/ML internships. If your team works on LLM systems, ML infrastructure or evaluation, I'd love to talk.</p>
+      <a class="mail" href="mailto:tashwinsjprof@gmail.com">tashwinsjprof@gmail.com</a>
+    </div>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/tashwin-sj-b0278022a/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+      <a href="https://github.com/Tashwinsj" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+      <a href="https://openreview.net/forum?id=mW0m1MlraP" target="_blank" rel="noopener">NeurIPS paper <span>↗</span></a>
+      <a href="Tashwin_resume.pdf" download>Résumé (PDF) <span>↓</span></a>
+    </div>
+    <div class="foot"><span>© 2026 Tashwin Sasalu Jagadeesha</span><span>Boston, MA</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  try{var t=localStorage.getItem('theme'); if(t) root.setAttribute('data-theme',t);}catch(e){}
+  btn.addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    var next=cur==='dark'?'light':'dark'; root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next);}catch(e){}
+  });
+
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function count(el){
+    var end=+el.dataset.count; if(reduce||!end) return;
+    var dur=1400, t0=performance.now();
+    (function step(t){var p=Math.min((t-t0)/dur,1), e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(end*e).toLocaleString('en-US'); if(p<1) requestAnimationFrame(step);})(t0);
+  }
+  function show(el){
+    el.classList.add('in');
+    setTimeout(function(){el.style.transitionDelay=''},1200);
+    el.querySelectorAll('.bar-fill').forEach(function(b){b.style.width=b.dataset.w+'%'});
+    el.querySelectorAll('[data-count]').forEach(count);
+  }
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.rv').forEach(show);return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){show(en.target); io.unobserve(en.target);} });
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(function(e){
+    var sib=[].indexOf.call(e.parentElement.children,e);
+    e.style.transitionDelay=Math.min(Math.max(sib,0),4)*60+'ms';
+    io.observe(e);
+  });
+})();
+</script>
+</body>
+</html>
